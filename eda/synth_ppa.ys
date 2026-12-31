@@ -1,0 +1,16 @@
+read_verilog -sv -Ineurocore_rtl \
+  eda/ram_macro.sv \
+  neurocore_rtl/top_neurocore.sv \
+  neurocore_rtl/register_file.sv \
+  neurocore_rtl/decoder.sv \
+  neurocore_rtl/alu.sv \
+  neurocore_rtl/branch_unit.sv \
+  neurocore_rtl/forwarding_unit.sv \
+  neurocore_rtl/hazard_unit.sv \
+  neurocore_rtl/performance_counters.sv \
+  neurocore_rtl/config_registers.sv
+
+synth -top top_neurocore
+abc -g AND,NAND,OR,NOR,XOR,XNOR,MUX
+opt_clean
+stat

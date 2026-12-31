@@ -1,0 +1,29 @@
+{
+  "features": [
+    "config_id",
+    "branch_ratio",
+    "load_ratio",
+    "store_ratio",
+    "stall_ratio",
+    "base_cpi",
+    "base_mispred_rate",
+    "gate_equivalents"
+  ],
+  "target": "cpi",
+  "num_rows": 24,
+  "cv_protocol": "GroupKFold(workload_family)",
+  "baseline_lr_mae": 0.04086,
+  "baseline_lr_rmse": 0.05336,
+  "rf_mae": 0.04354,
+  "rf_rmse": 0.04936,
+  "feature_importances": {
+    "config_id": 0.1236,
+    "branch_ratio": 0.1838,
+    "load_ratio": 0.0202,
+    "store_ratio": 0.0081,
+    "stall_ratio": 0.0063,
+    "base_cpi": 0.2016,
+    "base_mispred_rate": 0.3161,
+    "gate_equivalents": 0.1403
+  }
+}

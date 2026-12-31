@@ -1,0 +1,34 @@
+{
+  "0": {
+    "total_yosys_cells": 7514,
+    "comb_cells": 5812,
+    "ff_cells": 1701,
+    "gate_equivalents": 13466.5,
+    "estimated_core_area_um2": 49826.1,
+    "name": "Static Always-Not-Taken"
+  },
+  "1": {
+    "total_yosys_cells": 12143,
+    "comb_cells": 8445,
+    "ff_cells": 3697,
+    "gate_equivalents": 25081.5,
+    "estimated_core_area_um2": 92801.6,
+    "name": "2-Bit Saturating BHT + BTB"
+  },
+  "2": {
+    "total_yosys_cells": 12045,
+    "comb_cells": 8416,
+    "ff_cells": 3628,
+    "gate_equivalents": 24742.0,
+    "estimated_core_area_um2": 91545.4,
+    "name": "BTFN + BTB"
+  },
+  "-1": {
+    "total_yosys_cells": 12203,
+    "comb_cells": 8503,
+    "ff_cells": 3699,
+    "gate_equivalents": 25148.5,
+    "estimated_core_area_um2": 93049.5,
+    "name": "Full Adaptive Core (Runtime 0/1/2)"
+  }
+}

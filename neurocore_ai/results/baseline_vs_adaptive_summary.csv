@@ -1,0 +1,9 @@
+workload_id,workload_family,retired_inst,base_cycles,bht_cycles,base_cpi,bht_cpi,time_reduction_pct,mispred_reduction_pct
+matmul,arithmetic,1611,2200,2052,1.36561,1.27374,6.73,6.79
+alu_chain,arithmetic,1706,1955,1721,1.14596,1.00879,11.97,97.5
+dot_product,arithmetic,13561,19606,16372,1.44576,1.20729,16.5,54.58
+branch_heavy,control,11166,16295,13821,1.45934,1.23778,15.18,45.2
+quicksort,sorting,1137,1633,1455,1.43624,1.27968,10.9,50.68
+bubble_sort,sorting,3229,3901,3487,1.20811,1.0799,10.61,74.19
+mem_walk,memory,3616,4391,3645,1.21433,1.00802,16.99,97.39
+crc_loop,embedded,2262,2845,2347,1.25774,1.03758,17.5,86.76

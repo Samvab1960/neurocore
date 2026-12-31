@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+*.vcd
+neurocore_rtl/obj_dir/
+neurocore_rtl/obj_hil/
+eda/_tmp_*.ys
+benchmarks/build/*.elf
+benchmarks/build/*.dump
